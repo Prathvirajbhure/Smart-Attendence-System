@@ -3,9 +3,7 @@
 A full-stack **MERN** web application that automates attendance tracking using **browser-based (Edge-AI) facial recognition** and **real-time blink liveness detection**. By running neural networks directly in the client's browser with `face-api.js`, the system minimizes server latency, prevents proxy attendance via photo/screen spoofing, and protects privacy by storing 128-dimensional mathematical face descriptors instead of raw images.
 
 - **Live Frontend:** [smart-attendence-system-gold.vercel.app](https://smart-attendence-system-gold.vercel.app)
-- **Live Backend API:** [smart-attendence-system-1-y8g4.onrender.com](https://smart-attendence-system-1-y8g4.onrender.com)
 
-> **Note:** The backend is hosted on Render's free tier and may take ~50–60 seconds to wake up after 15 minutes of inactivity.
 
 ---
 
